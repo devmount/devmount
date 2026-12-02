@@ -6,6 +6,6 @@ I'm Andreas. I'm a freelance web developer, creator and consultant in Berlin, Ge
 - 📫 Check [my website](https://devmount.com) or [email me](mailto:hello@devmount.com)
 - 🤓 Fun fact: My first own computer was an Acer Travelmate 220 laptop with both, a floppy and a CD drive!
 
-I love Open Source Software and joined GitHub **13** years ago. Since then I pushed **13421** commits, opened **611** issues, submitted **1335** and reviewed **1481** pull requests, received **1250** stars across **64** personal projects and contributed to **18** public repositories.
+I love Open Source Software and joined GitHub **13** years ago. Since then I pushed **13451** commits, opened **618** issues, submitted **1337** and reviewed **1483** pull requests, received **1251** stars across **64** personal projects and contributed to **18** public repositories.
 
 Happy coding!
